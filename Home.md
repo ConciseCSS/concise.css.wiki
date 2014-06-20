@@ -2,7 +2,7 @@ Welcome to the Concise wiki!
 
 ## Navigation
 * [Website](http://concisecss.com)
-* [Changelog]()
+* [Changelog](https://github.com/ConciseCSS/concise.css/wiki/Changelog)
 * [Twitter](http://twitter.com/ConciseCSS)
 * [Facebook](http://facebook.com/ConciseCSS)
 
